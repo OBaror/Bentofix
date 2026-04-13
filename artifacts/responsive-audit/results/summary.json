@@ -1,0 +1,741 @@
+[
+  {
+    "viewport": "mobile",
+    "route": "/dashboard",
+    "label": "tenant-dashboard",
+    "role": "tenant",
+    "overflowX": 0,
+    "bodyScrollWidth": 390,
+    "windowInnerWidth": 390,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\tenant-dashboard-mobile.png",
+    "textSample": "Action simulee avec succes (Mode Demo)\nB\nentoFix\nRendu\nU\nACTIVATION EN ATTENTE\nLa caution doit maintenant etre reglee\n\nVotre bail est bien signe. Le logement et les acces maintenan",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "h-14 items-center justify-between border-b border-border px-4 md:px-6 sticky top-0 z-40 bg-background/80 backdrop-blur-xl print:hidden flex",
+        "display": "flex",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      },
+      {
+        "tag": "nav",
+        "className": "fixed bottom-4 left-4 right-4 z-50 print:hidden lg:hidden",
+        "display": "block",
+        "position": "fixed",
+        "bottom": "16px"
+      }
+    ]
+  },
+  {
+    "viewport": "mobile",
+    "route": "/reservations",
+    "label": "tenant-reservations",
+    "role": "tenant",
+    "overflowX": 0,
+    "bodyScrollWidth": 408,
+    "windowInnerWidth": 390,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\tenant-reservations-mobile.png",
+    "textSample": "B\nentoFix\nRendu\nD\nMon Planning Maintenance\n\nVue locataire: vous visualisez uniquement vos interventions planifiées. La modification de date annule le RDV actuel et vous oblige à ch",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "h-14 items-center justify-between border-b border-border px-4 md:px-6 sticky top-0 z-40 bg-background/80 backdrop-blur-xl print:hidden flex",
+        "display": "flex",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      },
+      {
+        "tag": "nav",
+        "className": "fixed bottom-4 left-4 right-4 z-50 print:hidden lg:hidden",
+        "display": "block",
+        "position": "fixed",
+        "bottom": "16px"
+      }
+    ]
+  },
+  {
+    "viewport": "mobile",
+    "route": "/tenant/providers/search",
+    "label": "tenant-provider-search",
+    "role": "tenant",
+    "overflowX": 0,
+    "bodyScrollWidth": 390,
+    "windowInnerWidth": 390,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\tenant-provider-search-mobile.png",
+    "textSample": "Action simulee avec succes (Mode Demo)\nB\nentoFix\nRendu\nU\nRecherche prestataire\n\nTrouvez le bon artisan selon le métier, le tarif et la fiabilite.\n\nTous\nElectricien\nPlombier\nSerruri",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "h-14 items-center justify-between border-b border-border px-4 md:px-6 sticky top-0 z-40 bg-background/80 backdrop-blur-xl print:hidden flex",
+        "display": "flex",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      },
+      {
+        "tag": "nav",
+        "className": "fixed bottom-4 left-4 right-4 z-50 print:hidden lg:hidden",
+        "display": "block",
+        "position": "fixed",
+        "bottom": "16px"
+      }
+    ]
+  },
+  {
+    "viewport": "mobile",
+    "route": "/provider",
+    "label": "provider-home",
+    "role": "provider",
+    "overflowX": 0,
+    "bodyScrollWidth": 390,
+    "windowInnerWidth": 390,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\provider-home-mobile.png",
+    "textSample": "B\nentoFix\nRendu\nD\n\nFinalisez votre profil prestataire\n\nComplétez votre fiche publique pour activer toutes les fonctionnalités prestataires.\n\nCompléter le profil\nBento Dashboard Pre",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "h-14 items-center justify-between border-b border-border px-4 md:px-6 sticky top-0 z-40 bg-background/80 backdrop-blur-xl print:hidden flex",
+        "display": "flex",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      },
+      {
+        "tag": "nav",
+        "className": "fixed bottom-4 left-4 right-4 z-50 print:hidden lg:hidden",
+        "display": "block",
+        "position": "fixed",
+        "bottom": "16px"
+      }
+    ]
+  },
+  {
+    "viewport": "mobile",
+    "route": "/provider/schedule",
+    "label": "provider-schedule",
+    "role": "provider",
+    "overflowX": 0,
+    "bodyScrollWidth": 390,
+    "windowInnerWidth": 390,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\provider-schedule-mobile.png",
+    "textSample": "B\nentoFix\nRendu\nD\n\nFinalisez votre profil prestataire\n\nComplétez votre fiche publique pour activer toutes les fonctionnalités prestataires.\n\nCompléter le profil\nLe planning global ",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "h-14 items-center justify-between border-b border-border px-4 md:px-6 sticky top-0 z-40 bg-background/80 backdrop-blur-xl print:hidden flex",
+        "display": "flex",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      },
+      {
+        "tag": "nav",
+        "className": "fixed bottom-4 left-4 right-4 z-50 print:hidden lg:hidden",
+        "display": "block",
+        "position": "fixed",
+        "bottom": "16px"
+      }
+    ]
+  },
+  {
+    "viewport": "mobile",
+    "route": "/provider/finance",
+    "label": "provider-finance",
+    "role": "provider",
+    "overflowX": 0,
+    "bodyScrollWidth": 390,
+    "windowInnerWidth": 390,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\provider-finance-mobile.png",
+    "textSample": "B\nentoFix\nRendu\nD\n\nFinalisez votre profil prestataire\n\nComplétez votre fiche publique pour activer toutes les fonctionnalités prestataires.\n\nCompléter le profil\nDEVIS & FACTURES\nMe",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "h-14 items-center justify-between border-b border-border px-4 md:px-6 sticky top-0 z-40 bg-background/80 backdrop-blur-xl print:hidden flex",
+        "display": "flex",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      },
+      {
+        "tag": "nav",
+        "className": "fixed bottom-4 left-4 right-4 z-50 print:hidden lg:hidden",
+        "display": "block",
+        "position": "fixed",
+        "bottom": "16px"
+      }
+    ]
+  },
+  {
+    "viewport": "mobile",
+    "route": "/settings/billing",
+    "label": "provider-billing",
+    "role": "provider",
+    "overflowX": 0,
+    "bodyScrollWidth": 390,
+    "windowInnerWidth": 390,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\provider-billing-mobile.png",
+    "textSample": "B\nentoFix\nRendu\nD\nVotre Abonnement\n\nGérez votre plan et accédez à l'ensemble des fonctionnalités\n\nEssai gratuit de 7 jours\n\nLe premier abonnement payant démarre avec 7 jours d'essa",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "h-14 items-center justify-between border-b border-border px-4 md:px-6 sticky top-0 z-40 bg-background/80 backdrop-blur-xl print:hidden flex",
+        "display": "flex",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      },
+      {
+        "tag": "nav",
+        "className": "fixed bottom-4 left-4 right-4 z-50 print:hidden lg:hidden",
+        "display": "block",
+        "position": "fixed",
+        "bottom": "16px"
+      }
+    ]
+  },
+  {
+    "viewport": "mobile",
+    "route": "/rendu-projet",
+    "label": "project-render",
+    "role": "provider",
+    "overflowX": 0,
+    "bodyScrollWidth": 390,
+    "windowInnerWidth": 390,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\project-render-mobile.png",
+    "textSample": "Retour au dashboard\nMode edition\nAjouter une section\nReinitialiser\nImprimer\nTélécharger PDF propre\nPARTIE A - DOSSIER DE SPECIFICATION\nBentoFix\nDossier editable complet aligne sur ",
+    "fixedBottomBars": [],
+    "printState": []
+  },
+  {
+    "viewport": "tablet",
+    "route": "/dashboard",
+    "label": "tenant-dashboard",
+    "role": "tenant",
+    "overflowX": 0,
+    "bodyScrollWidth": 768,
+    "windowInnerWidth": 768,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\tenant-dashboard-tablet.png",
+    "textSample": "B\nentoFix\nRendu\nD\nACTIVATION EN ATTENTE\nLa caution doit maintenant etre reglee\n\nVotre bail est bien signe. Le logement et les acces maintenance seront actives des que la caution se",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "h-14 items-center justify-between border-b border-border px-4 md:px-6 sticky top-0 z-40 bg-background/80 backdrop-blur-xl print:hidden flex",
+        "display": "flex",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      },
+      {
+        "tag": "nav",
+        "className": "fixed bottom-4 left-4 right-4 z-50 print:hidden lg:hidden",
+        "display": "block",
+        "position": "fixed",
+        "bottom": "16px"
+      }
+    ]
+  },
+  {
+    "viewport": "tablet",
+    "route": "/reservations",
+    "label": "tenant-reservations",
+    "role": "tenant",
+    "overflowX": 0,
+    "bodyScrollWidth": 768,
+    "windowInnerWidth": 768,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\tenant-reservations-tablet.png",
+    "textSample": "B\nentoFix\nAccueil\nBentoFix\n\nConnectez-vous à votre compte\n\nEmail\nMot de passe\nConnexion avec le rôleLocataire\n\nVous pouvez changer de rôle à chaque connexion.\n\nSe connecter\nMot de ",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "sticky top-0 z-50 w-full border-b border-primary/25 bg-background/80 backdrop-blur-xl",
+        "display": "block",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      }
+    ]
+  },
+  {
+    "viewport": "tablet",
+    "route": "/tenant/providers/search",
+    "label": "tenant-provider-search",
+    "role": "tenant",
+    "overflowX": 0,
+    "bodyScrollWidth": 768,
+    "windowInnerWidth": 768,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\tenant-provider-search-tablet.png",
+    "textSample": "B\nentoFix\nAccueil\nBentoFix\n\nConnectez-vous à votre compte\n\nEmail\nMot de passe\nConnexion avec le rôleLocataire\n\nVous pouvez changer de rôle à chaque connexion.\n\nSe connecter\nMot de ",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "sticky top-0 z-50 w-full border-b border-primary/25 bg-background/80 backdrop-blur-xl",
+        "display": "block",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      }
+    ]
+  },
+  {
+    "viewport": "tablet",
+    "route": "/provider",
+    "label": "provider-home",
+    "role": "provider",
+    "overflowX": 0,
+    "bodyScrollWidth": 768,
+    "windowInnerWidth": 768,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\provider-home-tablet.png",
+    "textSample": "Action simulee avec succes (Mode Demo)\nB\nentoFix\nRendu\nU\n\nFinalisez votre profil prestataire\n\nComplétez votre fiche publique pour activer toutes les fonctionnalités prestataires.\n\n",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "h-14 items-center justify-between border-b border-border px-4 md:px-6 sticky top-0 z-40 bg-background/80 backdrop-blur-xl print:hidden flex",
+        "display": "flex",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      },
+      {
+        "tag": "nav",
+        "className": "fixed bottom-4 left-4 right-4 z-50 print:hidden lg:hidden",
+        "display": "block",
+        "position": "fixed",
+        "bottom": "16px"
+      }
+    ]
+  },
+  {
+    "viewport": "tablet",
+    "route": "/provider/schedule",
+    "label": "provider-schedule",
+    "role": "provider",
+    "overflowX": 0,
+    "bodyScrollWidth": 768,
+    "windowInnerWidth": 768,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\provider-schedule-tablet.png",
+    "textSample": "B\nentoFix\nRendu\nD\n\nFinalisez votre profil prestataire\n\nComplétez votre fiche publique pour activer toutes les fonctionnalités prestataires.\n\nCompléter le profil\nLe planning global ",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "h-14 items-center justify-between border-b border-border px-4 md:px-6 sticky top-0 z-40 bg-background/80 backdrop-blur-xl print:hidden flex",
+        "display": "flex",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      },
+      {
+        "tag": "nav",
+        "className": "fixed bottom-4 left-4 right-4 z-50 print:hidden lg:hidden",
+        "display": "block",
+        "position": "fixed",
+        "bottom": "16px"
+      }
+    ]
+  },
+  {
+    "viewport": "tablet",
+    "route": "/provider/finance",
+    "label": "provider-finance",
+    "role": "provider",
+    "overflowX": 0,
+    "bodyScrollWidth": 768,
+    "windowInnerWidth": 768,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\provider-finance-tablet.png",
+    "textSample": "B\nentoFix\nRendu\nD\n\nFinalisez votre profil prestataire\n\nComplétez votre fiche publique pour activer toutes les fonctionnalités prestataires.\n\nCompléter le profil\nDEVIS & FACTURES\nMe",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "h-14 items-center justify-between border-b border-border px-4 md:px-6 sticky top-0 z-40 bg-background/80 backdrop-blur-xl print:hidden flex",
+        "display": "flex",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      },
+      {
+        "tag": "nav",
+        "className": "fixed bottom-4 left-4 right-4 z-50 print:hidden lg:hidden",
+        "display": "block",
+        "position": "fixed",
+        "bottom": "16px"
+      }
+    ]
+  },
+  {
+    "viewport": "tablet",
+    "route": "/settings/billing",
+    "label": "provider-billing",
+    "role": "provider",
+    "overflowX": 0,
+    "bodyScrollWidth": 768,
+    "windowInnerWidth": 768,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\provider-billing-tablet.png",
+    "textSample": "B\nentoFix\nRendu\nD\nVotre Abonnement\n\nGérez votre plan et accédez à l'ensemble des fonctionnalités\n\nEssai gratuit de 7 jours\n\nLe premier abonnement payant démarre avec 7 jours d'essa",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "h-14 items-center justify-between border-b border-border px-4 md:px-6 sticky top-0 z-40 bg-background/80 backdrop-blur-xl print:hidden flex",
+        "display": "flex",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      },
+      {
+        "tag": "nav",
+        "className": "fixed bottom-4 left-4 right-4 z-50 print:hidden lg:hidden",
+        "display": "block",
+        "position": "fixed",
+        "bottom": "16px"
+      }
+    ]
+  },
+  {
+    "viewport": "tablet",
+    "route": "/rendu-projet",
+    "label": "project-render",
+    "role": "provider",
+    "overflowX": 0,
+    "bodyScrollWidth": 768,
+    "windowInnerWidth": 768,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\project-render-tablet.png",
+    "textSample": "Retour au dashboard\nMode edition\nAjouter une section\nReinitialiser\nImprimer\nTélécharger PDF propre\nPARTIE A - DOSSIER DE SPECIFICATION\nBentoFix\nDossier editable complet aligne sur ",
+    "fixedBottomBars": [],
+    "printState": []
+  },
+  {
+    "viewport": "desktop",
+    "route": "/dashboard",
+    "label": "tenant-dashboard",
+    "role": "tenant",
+    "overflowX": 0,
+    "bodyScrollWidth": 1440,
+    "windowInnerWidth": 1440,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\tenant-dashboard-desktop.png",
+    "textSample": "BentoFix\n\nPROPERTY MANAGEMENT\n\nLOCATAIRE\nD\nProfil\n\nNAVIGATION\n\nAccueil\nPlanning\nMes Tickets\nMon Dossier\nMes Candidatures\nChercher un bien\nMessages\nMon Score\n\nCOMPTE\n\nPAYER CAUTION\n",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "h-14 items-center justify-between border-b border-border px-4 md:px-6 sticky top-0 z-40 bg-background/80 backdrop-blur-xl print:hidden flex",
+        "display": "flex",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      },
+      {
+        "tag": "nav",
+        "className": "fixed bottom-4 left-4 right-4 z-50 print:hidden lg:hidden",
+        "display": "none",
+        "position": "fixed",
+        "bottom": "16px"
+      }
+    ]
+  },
+  {
+    "viewport": "desktop",
+    "route": "/reservations",
+    "label": "tenant-reservations",
+    "role": "tenant",
+    "overflowX": 0,
+    "bodyScrollWidth": 1440,
+    "windowInnerWidth": 1440,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\tenant-reservations-desktop.png",
+    "textSample": "BentoFix\n\nPROPERTY MANAGEMENT\n\nLOCATAIRE\nD\nProfil\n\nNAVIGATION\n\nAccueil\nPlanning\nMes Tickets\nMon Dossier\nMes Candidatures\nChercher un bien\nMessages\nMon Score\n\nCOMPTE\n\nPAYER CAUTION\n",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "h-14 items-center justify-between border-b border-border px-4 md:px-6 sticky top-0 z-40 bg-background/80 backdrop-blur-xl print:hidden flex",
+        "display": "flex",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      },
+      {
+        "tag": "nav",
+        "className": "fixed bottom-4 left-4 right-4 z-50 print:hidden lg:hidden",
+        "display": "none",
+        "position": "fixed",
+        "bottom": "16px"
+      }
+    ]
+  },
+  {
+    "viewport": "desktop",
+    "route": "/tenant/providers/search",
+    "label": "tenant-provider-search",
+    "role": "tenant",
+    "overflowX": 0,
+    "bodyScrollWidth": 1440,
+    "windowInnerWidth": 1440,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\tenant-provider-search-desktop.png",
+    "textSample": "BentoFix\n\nPROPERTY MANAGEMENT\n\nLOCATAIRE\nD\nProfil\n\nNAVIGATION\n\nAccueil\nPlanning\nMes Tickets\nMon Dossier\nMes Candidatures\nChercher un bien\nMessages\nMon Score\n\nCOMPTE\n\nPAYER CAUTION\n",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "h-14 items-center justify-between border-b border-border px-4 md:px-6 sticky top-0 z-40 bg-background/80 backdrop-blur-xl print:hidden flex",
+        "display": "flex",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      },
+      {
+        "tag": "nav",
+        "className": "fixed bottom-4 left-4 right-4 z-50 print:hidden lg:hidden",
+        "display": "none",
+        "position": "fixed",
+        "bottom": "16px"
+      }
+    ]
+  },
+  {
+    "viewport": "desktop",
+    "route": "/provider",
+    "label": "provider-home",
+    "role": "provider",
+    "overflowX": 0,
+    "bodyScrollWidth": 1440,
+    "windowInnerWidth": 1440,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\provider-home-desktop.png",
+    "textSample": "BentoFix\n\nPROPERTY MANAGEMENT\n\nPRESTATAIRE\nD\nProfil\nBasculer vers Prestataire\n\nNAVIGATION\n\nAccueil\nPlanning\nMessages\nDevis & Factures\nProfil public\nParamètres\n\nCOMPTE\n\nBAIL REQUIS\n",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "h-14 items-center justify-between border-b border-border px-4 md:px-6 sticky top-0 z-40 bg-background/80 backdrop-blur-xl print:hidden flex",
+        "display": "flex",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      },
+      {
+        "tag": "nav",
+        "className": "fixed bottom-4 left-4 right-4 z-50 print:hidden lg:hidden",
+        "display": "none",
+        "position": "fixed",
+        "bottom": "16px"
+      }
+    ]
+  },
+  {
+    "viewport": "desktop",
+    "route": "/provider/schedule",
+    "label": "provider-schedule",
+    "role": "provider",
+    "overflowX": 0,
+    "bodyScrollWidth": 1440,
+    "windowInnerWidth": 1440,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\provider-schedule-desktop.png",
+    "textSample": "BentoFix\n\nPROPERTY MANAGEMENT\n\nPRESTATAIRE\nD\nProfil\nBasculer vers Prestataire\n\nNAVIGATION\n\nAccueil\nPlanning\nMessages\nDevis & Factures\nProfil public\nParamètres\n\nCOMPTE\n\nBAIL REQUIS\n",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "h-14 items-center justify-between border-b border-border px-4 md:px-6 sticky top-0 z-40 bg-background/80 backdrop-blur-xl print:hidden flex",
+        "display": "flex",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      },
+      {
+        "tag": "nav",
+        "className": "fixed bottom-4 left-4 right-4 z-50 print:hidden lg:hidden",
+        "display": "none",
+        "position": "fixed",
+        "bottom": "16px"
+      }
+    ]
+  },
+  {
+    "viewport": "desktop",
+    "route": "/provider/finance",
+    "label": "provider-finance",
+    "role": "provider",
+    "overflowX": 0,
+    "bodyScrollWidth": 1440,
+    "windowInnerWidth": 1440,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\provider-finance-desktop.png",
+    "textSample": "BentoFix\n\nPROPERTY MANAGEMENT\n\nPRESTATAIRE\nD\nProfil\nBasculer vers Prestataire\n\nNAVIGATION\n\nAccueil\nPlanning\nMessages\nDevis & Factures\nProfil public\nParamètres\n\nCOMPTE\n\nBAIL REQUIS\n",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "h-14 items-center justify-between border-b border-border px-4 md:px-6 sticky top-0 z-40 bg-background/80 backdrop-blur-xl print:hidden flex",
+        "display": "flex",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      },
+      {
+        "tag": "nav",
+        "className": "fixed bottom-4 left-4 right-4 z-50 print:hidden lg:hidden",
+        "display": "none",
+        "position": "fixed",
+        "bottom": "16px"
+      }
+    ]
+  },
+  {
+    "viewport": "desktop",
+    "route": "/settings/billing",
+    "label": "provider-billing",
+    "role": "provider",
+    "overflowX": 0,
+    "bodyScrollWidth": 1440,
+    "windowInnerWidth": 1440,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\provider-billing-desktop.png",
+    "textSample": "BentoFix\n\nPROPERTY MANAGEMENT\n\nLOCATAIRE\nD\nProfil\nBasculer vers Prestataire\n\nNAVIGATION\n\nAccueil\nPlanning\nMes Tickets\nMon Dossier\nMes Candidatures\nChercher un bien\nMessages\nMon Sco",
+    "fixedBottomBars": [
+      {
+        "tag": "header",
+        "className": "h-14 items-center justify-between border-b border-border px-4 md:px-6 sticky top-0 z-40 bg-background/80 backdrop-blur-xl print:hidden flex",
+        "display": "flex",
+        "position": "sticky",
+        "bottom": "auto"
+      },
+      {
+        "tag": "footer",
+        "className": "border-t border-primary/15 bg-background/70 px-6 py-12 backdrop-blur-sm print:hidden",
+        "display": "block",
+        "position": "static",
+        "bottom": "auto"
+      },
+      {
+        "tag": "nav",
+        "className": "fixed bottom-4 left-4 right-4 z-50 print:hidden lg:hidden",
+        "display": "none",
+        "position": "fixed",
+        "bottom": "16px"
+      }
+    ]
+  },
+  {
+    "viewport": "desktop",
+    "route": "/rendu-projet",
+    "label": "project-render",
+    "role": "provider",
+    "overflowX": 0,
+    "bodyScrollWidth": 1440,
+    "windowInnerWidth": 1440,
+    "screenshot": "C:\\Users\\orone\\OneDrive - Reseau-GES\\Téléchargement\\Projet Bentofix panorama langage\\artifacts\\responsive-audit\\results\\project-render-desktop.png",
+    "textSample": "Retour au dashboard\nMode edition\nAjouter une section\nReinitialiser\nImprimer\nTélécharger PDF propre\nPARTIE A - DOSSIER DE SPECIFICATION\nBentoFix\nDossier editable complet aligne sur ",
+    "fixedBottomBars": [],
+    "printState": []
+  }
+]

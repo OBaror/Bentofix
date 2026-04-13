@@ -1,0 +1,34 @@
+project_id = "ohivjkzdxbgogspnzoqg"
+
+[api]
+enabled = true
+port = 55421
+
+[db]
+port = 55422
+shadow_port = 55420
+
+[studio]
+enabled = true
+port = 55423
+
+[inbucket]
+enabled = true
+port = 55424
+
+[functions.admin-user-password]
+# Keep gateway JWT check off so browser preflight (OPTIONS) is accepted reliably.
+# Admin authorization is still enforced in function code via Authorization token checks.
+verify_jwt = false
+
+[functions.check-subscription]
+verify_jwt = false
+
+[functions.create-checkout]
+verify_jwt = false
+
+[functions.customer-portal]
+verify_jwt = false
+
+[functions.upload-ticket-photo]
+verify_jwt = false

@@ -1,0 +1,250 @@
+/* --- OPTIMISATIONS PRINT GLOBALES --- */
+@media print {
+  /* Masquer les éléments interactifs et non pertinents à l'impression */
+  .no-print, .btn, button, nav, .sidebar, .print-hide, .screen-only-block, .input, input, textarea, select, [role="button"], [data-testid*="button"] {
+    display: none !important;
+  }
+  /* Afficher les blocs réservés à l'impression */
+  .print-only-block {
+    display: block !important;
+  }
+  /* Forcer fond blanc et texte sombre */
+  body, .print-document-root, .print-page, .card-print-page {
+    background: #fff !important;
+    color: #111 !important;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif !important;
+  }
+  /* Sauts de page pour chaque carte ou section majeure */
+  .print-page, .card-print-page, .page-break, .print-break {
+    page-break-before: always;
+    break-before: page;
+    page-break-after: always;
+    break-after: page;
+  }
+  .print-page:last-child, .card-print-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+  /* Images et graphiques nets */
+  img, svg, .print-page img, .print-page svg {
+    max-width: 100% !important;
+    height: auto !important;
+    display: block !important;
+    object-fit: contain !important;
+    box-shadow: none !important;
+    background: none !important;
+    filter: none !important;
+  }
+  /* En-tête et pied de page personnalisés */
+  header.print-header, .print-header {
+    display: block !important;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    background: #fff !important;
+    color: #111 !important;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border-bottom: 1px solid #e0e7ef;
+    padding: 8px 32px;
+    z-index: 1000;
+  }
+  footer.print-footer, .print-footer {
+    display: block !important;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100vw;
+    background: #fff !important;
+    color: #111 !important;
+    font-size: 0.95rem;
+    border-top: 1px solid #e0e7ef;
+    padding: 6px 32px;
+    z-index: 1000;
+  }
+  /* Pagination automatique (si supporté) */
+  @page {
+    size: A4 landscape;
+    margin: 16mm 12mm 16mm 12mm;
+  }
+  /* Suppression des backgrounds inutiles */
+  .bg-emerald-50, .bg-amber-50, .bg-indigo-50, .bg-sky-50, .bg-card, .bg-slate-50, .bg-white, .bg-gray-50 {
+    background: #fff !important;
+  }
+  /* Amélioration de la lisibilité des titres */
+  h1, h2, h3, h4, h5, h6, .font-semibold {
+    color: #111 !important;
+    font-weight: 700 !important;
+  }
+  /* Bordures et arrondis premium */
+  .rounded-2xl, .rounded-[2rem], .rounded-full, .rounded-xl {
+    border-radius: 2rem !important;
+  }
+  /* Cartes et badges */
+  .card, .print-page, .card-print-page {
+    background: #fff !important;
+    border-radius: 2rem !important;
+    box-shadow: 0 2px 24px 0 #e0e7ef !important;
+    border: 1px solid #e0e7ef !important;
+    padding: 2rem !important;
+  }
+  .badge, .inline-flex.items-center {
+    background: #e0e7ef !important;
+    color: #6366f1 !important;
+    border-radius: 9999px !important;
+    font-weight: 600 !important;
+    font-size: 0.875rem !important;
+    padding: 0.25rem 0.75rem !important;
+    display: inline-block !important;
+  }
+  /* Correction des marges et centrage */
+  .print-page, .card-print-page {
+    margin: 0 auto !important;
+    width: 100% !important;
+    max-width: 900px !important;
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 48px !important;
+    box-shadow: none !important;
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+}
+@media print {
+  .pdf-image-break {
+    page-break-before: always;
+    page-break-after: avoid;
+    display: block !important;
+  }
+}
+@media print {
+  body, .print-document-root {
+    background: #f8fafc !important;
+    color: #0f172a !important;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif !important;
+  }
+  .card, .print-page, .card-print-page {
+    background: #fff !important;
+    border-radius: 2rem !important;
+    box-shadow: 0 2px 24px 0 #e0e7ef !important;
+    border: 1px solid #e0e7ef !important;
+    padding: 2rem !important;
+  }
+  .badge, .inline-flex.items-center {
+    background: #e0e7ef !important;
+    color: #6366f1 !important;
+    border-radius: 9999px !important;
+    font-weight: 600 !important;
+    font-size: 0.875rem !important;
+    padding: 0.25rem 0.75rem !important;
+    display: inline-block !important;
+  }
+  .bg-emerald-50, .bg-amber-50, .bg-indigo-50, .bg-sky-50, .bg-card {
+    background: #f0fdf4 !important;
+  }
+  .rounded-2xl, .rounded-[2rem], .rounded-full {
+    border-radius: 2rem !important;
+  }
+  .shadow-sm {
+    box-shadow: 0 2px 24px 0 #e0e7ef !important;
+  }
+  h1, h2, h3, h4, h5, h6, .font-semibold {
+    color: #0f172a !important;
+  }
+}
+@media print {
+  img, .print-page img {
+    max-width: 100% !important;
+    height: auto !important;
+    display: block !important;
+    object-fit: contain !important;
+    box-shadow: none !important;
+    background: none !important;
+  }
+  .print-page img {
+    width: 100% !important;
+    height: 600px !important;
+    object-fit: contain !important;
+  }
+}
+@media print {
+  .print-page, .card-print-page {
+    page-break-after: always;
+    break-after: always;
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    box-sizing: border-box;
+    background: #f8fafc !important;
+    border-radius: 2rem !important;
+    padding: 48px !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+    max-width: 900px !important;
+    box-shadow: none !important;
+  }
+  .print-page:last-child, .card-print-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+}
+@media print {
+  .recharts-responsive-container {
+    min-width: 600px !important;
+    min-height: 300px !important;
+    width: 100% !important;
+    height: 340px !important;
+  }
+}
+@media print {
+  @page {
+    size: A4 landscape;
+  }
+}
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
