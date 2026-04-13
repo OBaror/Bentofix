@@ -1,0 +1,9 @@
+﻿
+FullName                                                                       
+--------                                                                       
+C:\Users\orone\.vscode\extensions\.31866b7b-c11c-4181-9937-31a4477208fc\pyth...
+C:\Users\orone\.windsurf\extensions\saoudrizwan.claude-dev-3.76.0\.env.example 
+C:\Users\orone\OneDrive - Reseau-GES\projet-annuel-docker Orone et Rayan\.env  
+C:\Users\orone\OneDrive - Reseau-GES\Téléchargement\Projet Bentofix panorama...
+
+

@@ -1,0 +1,7 @@
+﻿
+.env:4:VITE_SUPABASE_URL=https://supabase.com/dashboard/project/uvdyqwobemscgfi
+gpkwe/
+.env:5:VITE_SUPABASE_ANON_KEY=sb_publishable_F-_cxvau_XVR1AzTf25VLw_v7wvPAUg
+.env:6:VITE_SUPABASE_SERVICE_ROLE_KEY=sb_secret__wU5k_mZTl9iP-5lZXhGKg_-z68WPX2
+
+
